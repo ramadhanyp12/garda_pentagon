@@ -1,0 +1,6 @@
+.DS_Store
+public/css/output.css
+node_modules/
+public/uploads/
+package-lock.json
+public/.DS_Store
